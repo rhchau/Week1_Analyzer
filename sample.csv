@@ -1,0 +1,5 @@
+ticker,date,transaction_type,quantity,price
+AAPL,2023-01-10,Buy,10,145.00
+MSFT,2023-02-15,Buy,5,250.00
+AAPL,2023-06-20,Sell,3,180.00
+NVDA,2023-09-01,Buy,4,470.00
